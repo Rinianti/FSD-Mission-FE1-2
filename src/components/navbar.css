@@ -1,0 +1,27 @@
+#dropdownMenu{
+display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #fff;
+    /* background-color: #000; */
+    /* border-bottom: 1px solid #fff; */
+    margin-left: 2000px;
+}
+#navlinks{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    /* color: #fff; */
+    /* background-color: #000; */
+    /* border-bottom: 1px solid #fff; */
+}

@@ -1,0 +1,69 @@
+
+/* Untuk halaman login */
+.auth-page.login-bg {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('/images/bg.jpg') no-repeat center center/cover;
+}
+
+/* Untuk halaman register */
+.auth-page.register-bg {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('/images/background.png') no-repeat center center/cover;
+
+}
+
+/* Container */
+.form-container {
+  background: rgba(0, 0, 0, 0.6);
+  /* max-width: 600px; */
+  /* margin: 50px auto; */
+  padding: 30px;
+  border-radius: 10px;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  /* height: 100vh; */
+  width: 20vw;
+
+}
+/* Logo chill*/
+.logo {
+  width: 200px;
+  height: 5vh;
+  margin-bottom: 1px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} */
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #9c1414;
+}
